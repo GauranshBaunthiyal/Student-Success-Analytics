@@ -203,3 +203,7 @@ The system provides:
 ## 📄 License
 
 This project is for educational and academic purposes.
+
+## Dataset Note
+
+Due to GitHub file size limitations, the `studentVle.csv` dataset file is not included in this repository.
